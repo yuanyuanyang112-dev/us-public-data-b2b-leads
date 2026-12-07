@@ -1,0 +1,21 @@
+state,recordStatus,openingSignal,leadScore,businessName,licenseType,venueCategory,address,city,zip,filingOrIssueDateIso
+TX,PENDING,NEW_APPLICATION,100,RAY'S SPORTSMAN CLUB,Wine & Beer Retailer's Permit,RESTAURANT_BAR,2101 N Main St,Fort Worth,761648512,2026-12-02
+NY,PENDING,NEW_APPLICATION,100,CANTEEN COFFEE CO. LLC,Restaurant,RESTAURANT_BAR,25 E Main St,Cambridge,12816,2026-12-02
+IL,ACTIVE,NEW_OPENING_ISSUED,92,CHA-CHIN,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,407 N CLARK ST,CHICAGO,60654,2026-11-30
+TX,PENDING,NEW_APPLICATION,100,Stagecoach Sports Bar and Grill,Private Club Registration,RESTAURANT_BAR,1183 W McHarg St,Stamford,79553,2026-12-02
+NY,PENDING,NEW_APPLICATION,100,Gravel Corp,Restaurant,RESTAURANT_BAR,110 Mulberry St Frnt A,New York,10013,2026-12-02
+IL,ACTIVE,NEW_OPENING_ISSUED,92,Our Mutual City Coffee Company,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,3600 W IRVING PARK RD,CHICAGO,60618,2026-11-27
+TX,PENDING,NEW_APPLICATION,100,Stagecoach Sports Bar and Grill,Food and Beverage Certificate,RESTAURANT_BAR,1183 W McHarg St,Stamford,79553,2026-12-02
+NY,PENDING,NEW_APPLICATION,100,Kabuki Sushi Team Inc,Restaurant,RESTAURANT_BAR,183 S Wellwood Ave,Lindenhurst,11757,2026-12-02
+IL,ACTIVE,NEW_OPENING_ISSUED,92,SIXTH ROOM SPIRITS,Tavern - Tavern - Consumption of Liquor on Premises,RESTAURANT_BAR,2412-2414 N MILWAUKEE AVE 1 & BSMT,CHICAGO,60647,2026-11-25
+TX,PENDING,NEW_APPLICATION,100,Antojitos Borinic,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,"11755 W. Little York Rd., Ste. B-101",Houston,77041,2026-12-01
+NY,PENDING,NEW_APPLICATION,100,Lucky Cat Newburgh LLC,Restaurant,RESTAURANT_BAR,47 Lander St,Newburgh,12550,2026-12-02
+IL,ACTIVE,NEW_OPENING_ISSUED,92,Shemroon,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2109-2111 W CHICAGO AVE 1-2,CHICAGO,60622,2026-11-24
+TX,PENDING,NEW_APPLICATION,100,Antojitos Borinic,Food and Beverage Certificate,RESTAURANT_BAR,"11755 W. Little York Rd., Ste. B-101",Houston,77041,2026-12-01
+NY,PENDING,NEW_APPLICATION,100,Ship of Fools,Restaurant,RESTAURANT_BAR,1152 1st Ave,New York,10065,2026-12-02
+IL,ACTIVE,NEW_OPENING_ISSUED,92,Shemroon,Outdoor Patio - Sale of Liquor Outdoors on Private Property,RESTAURANT_BAR,2109-2111 W CHICAGO AVE 1-2,CHICAGO,60622,2026-11-24
+TX,PENDING,NEW_APPLICATION,100,APT 9,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,1800 N Birdwell Ln,Big Spring,79720,2026-12-01
+NY,PENDING,NEW_APPLICATION,100,Asian Sichuan Trio,Restaurant,RESTAURANT_BAR,760 Amsterdam Ave,New York,10025,2026-12-01
+IL,ACTIVE,NEW_OPENING_ISSUED,92,EP FRESH MARKET,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,6783-6785 N NORTHWEST HWY 1,CHICAGO,60631,2026-11-23
+TX,PENDING,NEW_APPLICATION,100,Caferita's LLC,Wine & Beer Retailer's Permit,RESTAURANT_BAR,6392 Babcock Rd,San Antonio,782402515,2026-12-01
+NY,PENDING,NEW_APPLICATION,100,Cafe Nostra,Restaurant,RESTAURANT_BAR,110 Mulberry St,New York,10013,2026-12-01
