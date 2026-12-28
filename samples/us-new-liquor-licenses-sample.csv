@@ -1,21 +1,26 @@
-state,recordStatus,openingSignal,leadScore,businessName,licenseType,venueCategory,address,city,zip,filingOrIssueDateIso
-TX,PENDING,NEW_APPLICATION,100,RAY'S SPORTSMAN CLUB,Wine & Beer Retailer's Permit,RESTAURANT_BAR,2101 N Main St,Fort Worth,761648512,2026-12-02
-NY,PENDING,NEW_APPLICATION,100,CANTEEN COFFEE CO. LLC,Restaurant,RESTAURANT_BAR,25 E Main St,Cambridge,12816,2026-12-02
-IL,ACTIVE,NEW_OPENING_ISSUED,92,CHA-CHIN,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,407 N CLARK ST,CHICAGO,60654,2026-11-30
-TX,PENDING,NEW_APPLICATION,100,Stagecoach Sports Bar and Grill,Private Club Registration,RESTAURANT_BAR,1183 W McHarg St,Stamford,79553,2026-12-02
-NY,PENDING,NEW_APPLICATION,100,Gravel Corp,Restaurant,RESTAURANT_BAR,110 Mulberry St Frnt A,New York,10013,2026-12-02
-IL,ACTIVE,NEW_OPENING_ISSUED,92,Our Mutual City Coffee Company,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,3600 W IRVING PARK RD,CHICAGO,60618,2026-11-27
-TX,PENDING,NEW_APPLICATION,100,Stagecoach Sports Bar and Grill,Food and Beverage Certificate,RESTAURANT_BAR,1183 W McHarg St,Stamford,79553,2026-12-02
-NY,PENDING,NEW_APPLICATION,100,Kabuki Sushi Team Inc,Restaurant,RESTAURANT_BAR,183 S Wellwood Ave,Lindenhurst,11757,2026-12-02
-IL,ACTIVE,NEW_OPENING_ISSUED,92,SIXTH ROOM SPIRITS,Tavern - Tavern - Consumption of Liquor on Premises,RESTAURANT_BAR,2412-2414 N MILWAUKEE AVE 1 & BSMT,CHICAGO,60647,2026-11-25
-TX,PENDING,NEW_APPLICATION,100,Antojitos Borinic,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,"11755 W. Little York Rd., Ste. B-101",Houston,77041,2026-12-01
-NY,PENDING,NEW_APPLICATION,100,Lucky Cat Newburgh LLC,Restaurant,RESTAURANT_BAR,47 Lander St,Newburgh,12550,2026-12-02
-IL,ACTIVE,NEW_OPENING_ISSUED,92,Shemroon,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2109-2111 W CHICAGO AVE 1-2,CHICAGO,60622,2026-11-24
-TX,PENDING,NEW_APPLICATION,100,Antojitos Borinic,Food and Beverage Certificate,RESTAURANT_BAR,"11755 W. Little York Rd., Ste. B-101",Houston,77041,2026-12-01
-NY,PENDING,NEW_APPLICATION,100,Ship of Fools,Restaurant,RESTAURANT_BAR,1152 1st Ave,New York,10065,2026-12-02
-IL,ACTIVE,NEW_OPENING_ISSUED,92,Shemroon,Outdoor Patio - Sale of Liquor Outdoors on Private Property,RESTAURANT_BAR,2109-2111 W CHICAGO AVE 1-2,CHICAGO,60622,2026-11-24
-TX,PENDING,NEW_APPLICATION,100,APT 9,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,1800 N Birdwell Ln,Big Spring,79720,2026-12-01
-NY,PENDING,NEW_APPLICATION,100,Asian Sichuan Trio,Restaurant,RESTAURANT_BAR,760 Amsterdam Ave,New York,10025,2026-12-01
-IL,ACTIVE,NEW_OPENING_ISSUED,92,EP FRESH MARKET,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,6783-6785 N NORTHWEST HWY 1,CHICAGO,60631,2026-11-23
-TX,PENDING,NEW_APPLICATION,100,Caferita's LLC,Wine & Beer Retailer's Permit,RESTAURANT_BAR,6392 Babcock Rd,San Antonio,782402515,2026-12-01
-NY,PENDING,NEW_APPLICATION,100,Cafe Nostra,Restaurant,RESTAURANT_BAR,110 Mulberry St,New York,10013,2026-12-01
+Source,State,Status,Opening Signal,Lead Score,Business Name (DBA),Legal Entity,License Type,Venue Category,Filed / Issued Date,Full Address,City,County,ZIP
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Urban Air Harlingen,Bounce Harlingen LLC,Wine & Beer Retailer's Permit,RESTAURANT_BAR,2026-12-26,"2020 S Expressway 83, Harlingen, TX, 78552",Harlingen,Cameron,78552
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Cranberry Hole Consulting LLC,Cranberry Hole Consulting LLC,Summer Restaurant,RESTAURANT_BAR,2026-12-22,"2095 Montauk Hwy, Amagansett, NY, 11930",Amagansett,Suffolk,11930
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,OBAMA PRESIDENTIAL CENTER - TEACHING KITCHEN AND OUTDOOR PATIO,The Barack Obama Foundation,Outdoor Patio - Sale of Liquor Outdoors on Private Property,RESTAURANT_BAR,2026-12-23,"6021 S STONY ISLAND AVE 1, CHICAGO, IL, 60637",CHICAGO,JACKSON PARK,60637
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Waterstone Restaurant LLC,Waterstone Ranch Restaurant LLC,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,2026-12-26,"14614 CNTY RD 820, Rosharon, TX, 77583",Rosharon,Brazoria,77583
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,"American Legion, Department of New York, Montgomery Post 429 Inc","American Legion, Department of New York, Montgomery Post 429 Inc",Restaurant,RESTAURANT_BAR,2026-12-18,"6361 Mill St, Rhinebeck, NY, 12572",Rhinebeck,Dutchess,12572
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,OBAMA PRESIDENTIAL CENTER - TEACHING KITCHEN AND OUTDOOR PATIO,The Barack Obama Foundation,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2026-12-23,"6021 S STONY ISLAND AVE 1, CHICAGO, IL, 60637",CHICAGO,JACKSON PARK,60637
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Buy N Bye,BSD3 Investment LLC,Wine & Beer Retailer's Permit,RESTAURANT_BAR,2026-12-24,"2111 S Market St, Brenham, TX, 778335829",Brenham,Washington,778335829
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Elea at 50th Street LLC,Elea at 50th Street LLC,Restaurant,RESTAURANT_BAR,2026-12-18,"138 E 50th St, New York, NY, 10022",New York,New York,10022
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,Experience 868,Asolo LLC,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2026-12-18,"868 N FRANKLIN ST 1ST FL & MEZZ, CHICAGO, IL, 60610",CHICAGO,RIVER NORTH,60610
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Mr D's Just Slushin It,"MR. D's Just Slushin It, LLC",Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,2026-12-24,"17464 TX-242, Conroe, TX, 77302",Conroe,Montgomery,77302
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Five Iron Golf Tribeca LLC,Five Iron Golf Tribeca LLC,Restaurant,RESTAURANT_BAR,2026-12-18,"200 Hudson St Unit 101, New York, NY, 10013",New York,New York,10013
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,Door 24,Door 24 Wine LLC,Tavern - Tavern - Consumption of Liquor on Premises,RESTAURANT_BAR,2026-12-17,"2124 N DAMEN AVE 1ST, CHICAGO, IL, 60647",CHICAGO,BUCKTOWN,60647
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Mr D's Just Slushin It,"MR. D's Just Slushin It, LLC",Food and Beverage Certificate,RESTAURANT_BAR,2026-12-24,"17464 TX-242, Conroe, TX, 77302",Conroe,Montgomery,77302
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Rule of Three Group LLC,Rule of Three Group LLC,Restaurant,RESTAURANT_BAR,2026-12-18,"685 Woodward Ave, Ridgewood, NY, 11385",Ridgewood,Queens,11385
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,Miles Tavern,1510 W Fulton Restaurant LLC,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2026-12-17,"1512-1514 W FULTON ST, CHICAGO, IL, 60607",CHICAGO,WEST LOOP,60607
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Rusty Axe,Rusty Axe LLC,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,2026-12-24,"113 N 1st St, Lufkin, TX, 759043003",Lufkin,Angelina,759043003
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,"Tropical Island Lounge 77, Inc.","Tropical Island Lounge 77, Inc.",Restaurant,RESTAURANT_BAR,2026-12-18,"156 Dolson Ave, Middletown, NY, 10940",Middletown,Orange,10940
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,Miles Tavern,1510 W Fulton Restaurant LLC,Outdoor Patio - Sale of Liquor Outdoors on Private Property,RESTAURANT_BAR,2026-12-17,"1512-1514 W FULTON ST, CHICAGO, IL, 60607",CHICAGO,WEST LOOP,60607
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Brute,Salt Steel Service LLC,Mixed Beverage (Bar / Restaurant),RESTAURANT_BAR,2026-12-23,"1802 Greenville Ave #110, Dallas, TX, 75206",Dallas,Dallas,75206
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Canopy Club,The Canopy Club PJ LLC,Restaurant,RESTAURANT_BAR,2026-12-17,"5 Mill Creek Rd, Port Jefferson, NY, 11777",Port Jefferson,Suffolk,11777
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,HILTON GARDEN INN / CANOPY,226 W Jackson Management LLC,Consumption on Premises - Incidental Activity - Consumption of Liquor on Premises,RESTAURANT_BAR,2026-12-15,"226 W JACKSON BLVD LL-15, CHICAGO, IL, 60606",CHICAGO,LOOP,60606
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Cascadia Pizza Co,HNA PIZZA VENTURES LLC,Wine & Beer Retailer's Permit,RESTAURANT_BAR,2026-12-23,"2200 Stonebrook Pkwy, Frisco, TX, 75034",Frisco,Denton,75034
+NY_SLA_PENDING,NY,PENDING,NEW_APPLICATION,100,Francescos of Sayville,Francescos of Sayville LLC,Restaurant,RESTAURANT_BAR,2026-12-17,"60 Main St, Sayville, NY, 11782",Sayville,Suffolk,11782
+IL_CHICAGO_LIQUOR,IL,ACTIVE,NEW_OPENING_ISSUED,92,HILTON GARDEN INN / CANOPY,226 W Jackson Management LLC,Outdoor Patio - Sale of Liquor Outdoors on Private Property,RESTAURANT_BAR,2026-12-15,"226 W JACKSON BLVD LL-15, CHICAGO, IL, 60606",CHICAGO,LOOP,60606
+TX_TABC_PENDING,TX,PENDING,NEW_APPLICATION,100,Cascadia Pizza Co,HNA PIZZA VENTURES LLC,Food and Beverage Certificate,RESTAURANT_BAR,2026-12-23,"2200 Stonebrook Pkwy, Frisco, TX, 75034",Frisco,Denton,75034
