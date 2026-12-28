@@ -26,11 +26,13 @@ Fresh, structured B2B lead and company intelligence datasets sourced directly fr
 
 ---
 
-## Free Sample CSV Datasets
+## Free Sample CSV Datasets (Updated Dec 28, 2026)
 
 Inspect real output rows before running an Actor:
 
-- [`samples/us-new-liquor-licenses-sample.csv`](./samples/us-new-liquor-licenses-sample.csv) — newly filed/issued bar, restaurant, and hospitality liquor licenses (TX, NY, Chicago)
+- [`samples/us-building-permits-sample.csv`](./samples/us-building-permits-sample.csv) — 25 fresh US building permits (NYC, Chicago, Austin, Seattle) refreshed Dec 28, 2026
+- [`samples/us-new-liquor-licenses-sample.csv`](./samples/us-new-liquor-licenses-sample.csv) — 25 newly filed/issued bar, restaurant, and hospitality liquor licenses (TX, NY, Chicago) refreshed Dec 28, 2026
+- [`samples/us-new-business-licenses-sample.csv`](./samples/us-new-business-licenses-sample.csv) — 25 newly registered businesses and DBA openings (Chicago, SF, LA) refreshed Dec 28, 2026
 - [`samples/ai-startup-jobs-sample.csv`](./samples/ai-startup-jobs-sample.csv) — 20 live roles from Anthropic, OpenAI, Linear, Ramp, Notion, Palantir, Stripe, Databricks, Figma, and Scale AI
 - [`samples/us-customs-brokers-sample.csv`](./samples/us-customs-brokers-sample.csv) — 20 US CBP permitted customs brokers with phone numbers, corporate emails, and filer codes
 
