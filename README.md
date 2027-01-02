@@ -5,7 +5,7 @@ Fresh, structured B2B lead and company intelligence datasets sourced directly fr
 - **No browser automation or proxy overhead** (typical compute cost is `$0.01–$0.03` per 1,000 records)
 - **Clean JSON / CSV / Excel exports** with lead scoring, normalized dates, and deduplicated identifiers
 - **AI Agent & MCP compatible** via Apify's hosted MCP server (`https://mcp.apify.com`)
-- **No-Code Weekly CSV Packs:** Prefer spreadsheets without running code? Get weekly cleaned drops at [PermitPulse](https://permitpulse-leads.vercel.app/) or grab the [free 15-lead sample pack](https://yanyan44.gumroad.com/l/hccubln).
+- **Spreadsheet delivery** — Review our [free 15-row sample](https://yanyan44.gumroad.com/l/hccubln) or request a [custom public data workbook](https://yanyan44.gumroad.com/l/stpabq).
 
 ---
 
@@ -36,7 +36,7 @@ Inspect real output rows before running an Actor:
 - [`samples/ai-startup-jobs-sample.csv`](./samples/ai-startup-jobs-sample.csv) — 20 live roles from Anthropic, OpenAI, Linear, Ramp, Notion, Palantir, Stripe, Databricks, Figma, and Scale AI
 - [`samples/us-customs-brokers-sample.csv`](./samples/us-customs-brokers-sample.csv) — 20 US CBP permitted customs brokers with phone numbers, corporate emails, and filer codes
 
-*(Fresh weekly building permits, liquor licenses, and new business opening CSV drops are also available via [PermitPulse](https://permitpulse-leads.vercel.app/).)*
+**Custom workbooks** cover one agreed public source, one set of filters and up to 500 records. We include an exceptions list and a short verification note. Confirm the scope and delivery date before ordering. The [$49 commission](https://yanyan44.gumroad.com/l/stpabq) is split into a 50% deposit and a 50% balance on completion. [Weekly feed](https://yanyan44.gumroad.com/l/rluclo)
 
 ---
 
